@@ -1,0 +1,6 @@
+*.exe
+/bin/
+*.zip
+test*.png
+test.html
+test.txt
